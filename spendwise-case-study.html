@@ -3,9 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Linda Tali - SpendWise Smart Payment Recommendation Engine. Program-managed a two-project fintech build, vibecoded the MVP in Lovable, and connected Claude to Jira via MCP for live sprint monitoring.">
-    <meta name="keywords" content="Linda Tali, SpendWise, Vibecoding, Lovable, Claude MCP, Jira, Model Context Protocol, Fintech, AI Program Management, Agile, Software Project Management">
-    <title>SpendWise Smart Payment Recommendation Engine | Linda Tali</title>
+    <title>Connecting Claude to Jira with MCP: SpendWise | Linda Tali</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/brand/icon-180.png">
+    <meta name="description" content="How Linda Tali connected Claude to Jira through MCP and built the SpendWise fintech MVP in Lovable, as a Drexel course project.">
+    <link rel="canonical" href="https://talindagroup.com/spendwise-case-study.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Linda Tali">
+    <meta property="og:title" content="Connecting Claude to Jira with MCP: SpendWise | Linda Tali">
+    <meta property="og:description" content="How Linda Tali connected Claude to Jira through MCP and built the SpendWise fintech MVP in Lovable, as a Drexel course project.">
+    <meta property="og:url" content="https://talindagroup.com/spendwise-case-study.html">
+    <meta property="og:image" content="https://talindagroup.com/images/social-share.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Connecting Claude to Jira with MCP: SpendWise | Linda Tali">
+    <meta name="twitter:description" content="How Linda Tali connected Claude to Jira through MCP and built the SpendWise fintech MVP in Lovable, as a Drexel course project.">
+    <meta name="twitter:image" content="https://talindagroup.com/images/social-share.png">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Connecting Claude to Jira with MCP: SpendWise", "name": "Connecting Claude to Jira with MCP: SpendWise", "description": "How Linda Tali connected Claude to Jira through MCP and built the SpendWise fintech MVP in Lovable, as a Drexel course project.", "url": "https://talindagroup.com/spendwise-case-study.html", "image": "https://talindagroup.com/images/social-share.png", "author": {"@type": "Person", "@id": "https://talindagroup.com/#linda", "name": "Linda Tali", "url": "https://talindagroup.com/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Linda Tali", "item": "https://talindagroup.com/"}, {"@type": "ListItem", "position": 2, "name": "Connecting Claude to Jira with MCP: SpendWise", "item": "https://talindagroup.com/spendwise-case-study.html"}]}]}</script>
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1236TNZ977"></script>
     <script>
@@ -297,12 +310,13 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="case.css">
 </head>
 <body>
     <nav>
         <div class="container">
             <a href="index.html" class="logo">LINDA TALI</a>
-            <a href="index.html#projects" class="back-link">← Back to Projects</a>
+            <a href="index.html#work" class="back-link">← Back to Projects</a>
         </div>
     </nav>
 
@@ -357,7 +371,7 @@
         <p class="image-caption">The SpendWise MVP, vibecoded solo in Lovable: checking balance, safe-to-spend, and top spending categories at a glance.</p>
 
         <div class="highlight-box">
-            <h4>🎯 The Setup: A Real Program, Not a Toy Project</h4>
+            <h4>The Setup: A Real Program, Not a Toy Project</h4>
             <p>SpendWise is a Smart Payment Recommendation Engine for a fictional fintech client: it analyzes a user's cash flow and recommends whether to pay a bill in full, split it, or postpone it. Straightforward enough as a concept. The catch is that it was scoped, budgeted, and run as an actual two-project program, using the SAFe Architectural Runway pattern: <strong>P1</strong>, a rule-based recommendation engine (90 story points), and <strong>P2</strong>, an ML scoring engine (53 story points) that overlaps P1's tail end by a month. 143 story points total, one program.</p>
             <p style="margin-bottom: 0;">As Product Owner and Program Manager, I owned the business case, the budget (a $377K cost baseline with 10% contingency, tracked through EVM), the risk register, the sprint cadence, and a five-person cross-functional team: a frontend engineer, a data engineer, a backend engineer/Scrum Master, and a data scientist.</p>
         </div>
@@ -376,7 +390,7 @@
 
         <p>This is the skill I want a hiring manager to see directly: a PM who can go from requirements to a working prototype without waiting in an engineering queue, then hand that prototype to the team as a shared reference point instead of a slide deck.</p>
 
-        <h2>Piece 2: Connecting Claude to Jira Over MCP</h2>
+        <h2 id="claude-jira" style="scroll-margin-top: 110px;">Piece 2: Connecting Claude to Jira Over MCP</h2>
         <p>The second piece was wiring Claude directly into our Jira board (project KAN, 30+ tickets across three sprints) using the Model Context Protocol, so I could ask Claude to check sprint status, pull blocked tickets, and reason about risk exposure without opening Jira myself.</p>
 
         <p><strong>What this actually replaced:</strong></p>
@@ -449,12 +463,12 @@
             <a href="https://wise-spend-advice.lovable.app" target="_blank" style="display: inline-block; padding: 1.2rem 2.5rem; background: linear-gradient(135deg, var(--ai-purple), var(--ai-cyan)); color: white; text-decoration: none; border-radius: 12px; font-weight: 700; margin: 0.5rem;">View Live MVP</a>
             <a href="https://talindagroup.com/spendwise-a2/" target="_blank" style="display: inline-block; padding: 1.2rem 2.5rem; background: white; color: var(--tech-blue); text-decoration: none; border-radius: 12px; font-weight: 700; border: 2px solid var(--tech-blue); margin: 0.5rem;">View Technical Scope Site</a>
             <a href="https://github.com/lindatali/spendwise-a2" target="_blank" style="display: inline-block; padding: 1.2rem 2.5rem; background: white; color: var(--tech-blue); text-decoration: none; border-radius: 12px; font-weight: 700; border: 2px solid var(--tech-blue); margin: 0.5rem;">View on GitHub</a>
-            <a href="index.html#projects" style="display: inline-block; padding: 1.2rem 2.5rem; background: white; color: var(--navy); text-decoration: none; border-radius: 12px; font-weight: 700; border: 2px solid var(--navy); margin: 0.5rem;">← Back to Projects</a>
+            <a href="index.html#work" style="display: inline-block; padding: 1.2rem 2.5rem; background: white; color: var(--navy); text-decoration: none; border-radius: 12px; font-weight: 700; border: 2px solid var(--navy); margin: 0.5rem;">← Back to Projects</a>
         </div>
     </div>
 
     <footer style="background: var(--navy); color: white; text-align: center; padding: 3rem 2rem;">
-        <p style="color: var(--silver);">&copy; 2025 Linda Tali | Technical Program Manager</p>
+        <p style="color: var(--silver);">&copy; 2026 Linda Tali | AI Program Manager</p>
     </footer>
 </body>
 </html>

@@ -1,0 +1,22 @@
+/* Shared look for case study pages. Loads after each page's own styles. */
+@font-face{font-family:"Familjen Grotesk";src:url(fonts/familjen.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--tech-blue:#0063b8;--light-blue:#0063b8;--purple:#0063b8;--accent-purple:#0063b8;--tech-blue-glow:#0063b8;--accent-cyan:#0063b8;--festival-purple:#0063b8;--festival-pink:#0063b8;--gray:#55585f}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif}
+h1,h2,h3,h4,.logo,.nav-brand,.stat-number{font-family:"Familjen Grotesk","Hanken Grotesk",sans-serif!important;letter-spacing:-.02em}
+body .project-hero,body>.hero{background:#adb0b9!important;color:#15171c!important}
+body .project-hero *,body>.hero :is(h1,p,span,div){color:#15171c!important;-webkit-text-fill-color:currentColor}
+.project-hero::before,.project-hero::after,.hero::before,.hero::after{display:none!important}
+.project-meta{border-color:#15171c44!important}
+.project-tag,.hero-badge{background:none!important;border:0!important;padding:0!important;text-transform:none!important;backdrop-filter:none!important;letter-spacing:0!important;font-size:1rem!important}
+.stat-card,.highlight-box,.problem-box,.challenge-box,.solution-box{border-radius:4px!important;box-shadow:none!important}
+@media(max-width:700px){.project-hero h1,body>.hero h1{font-size:2.4rem!important}}
+@media(max-width:700px){
+.content{padding-inline:20px!important}
+.content :is(div,section){min-width:0;max-width:100%}
+.content [class*=grid]{grid-template-columns:minmax(0,1fr)!important}
+.content .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.content table{display:block;overflow-x:auto}
+.content a[style*=inline-block]{margin:0 0 12px!important;padding:14px 20px!important}
+}
+.project-meta{flex-wrap:wrap!important}

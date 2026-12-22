@@ -1,0 +1,29 @@
+# Linda Tali
+
+> AI Program Manager. I run programs with people and AI agents. I've launched AI, 3D and AR products with teams across Europe, the US and Asia, and I use Claude every day to keep the work moving.
+
+- Experience: 6+ years running AI, 3D, AR and livestream programs, including work for LVMH, Amazon and TikTok LIVE
+- LinkedIn: https://www.linkedin.com/in/linda-tali/
+
+## Selected work
+
+- [Worlds Away Festival AR app](https://talindagroup.com/worldsaway-festival.html): AR app for a music festival in Monterey, California, with about 7,400 attendees.
+- [Alpha3D](https://talindagroup.com/alpha3d-ai-platform.html): 15 direct reports and 45+ contributors making 3D models for LVMH, Amazon, Farfetch and Gucci. Cut a 500-product intake from about 4 days to a few hours. One outsourced project reached a 60% margin.
+- [TikTok LIVE international expansion](https://talindagroup.com/tiktok-live-project.html): Expansion from the UK to the US, Germany and Ireland. Overseas livestream sales up 35%, conversion up 45%.
+- [AI agents at Drexel LeBow](https://talindagroup.com/drexel-ai-agents.html): Project plan for the Executive Certificate in Applied AI Leadership, two Gemini agents teammates use, an analyst and verifier research workflow, and Claude connected to Jira through MCP with a human approving every change.
+
+## More client work
+
+- [Rimowa x Threedium](https://talindagroup.com/rimowa-threedium-project.html): 100+ animation-ready luggage models, coordinated across three companies.
+- [ArtSpaces](https://talindagroup.com/artspaces-project.html): Augmento's web AR platform for galleries and artists, from idea to launch.
+- [Miami Art Week](https://talindagroup.com/miami-artweek-project.html): An AR experience launched on time after cutting half the scope.
+
+## Competitions & coursework
+
+- [Deloitte Datathon 2026](https://talindagroup.com/deloitte-datathon.html): 2nd of 12 teams. A plan for a health system to buy out tobacco retailers, with a projected 38:1 ROI and $555M in value.
+- [Wharton Alliance x McKinsey](https://talindagroup.com/wharton-case-competition.html): Top 8 of 25 teams. A self-funding ESG plan for a $240M garment manufacturer, presented live to McKinsey judges.
+- [Adobe Case Competition World Cup](https://talindagroup.com/adobe-case-competition.html): 1 of 50 teams selected. A retargeting and lifecycle strategy for Quince, built on Adobe Customer Journey Analytics data.
+- [SmartShoe AI Coordination Layer](https://talindagroup.com/smartshoe-ai-coordination.html): Graduate capstone. A multi-agent system for supply chain decisions. Modeled on case data, not a live deployment: 70% fewer plan changes and up to $600K in avoided costs.
+- [SpendWise](https://talindagroup.com/spendwise-case-study.html): Course project. A payment recommendation tool for a fictional fintech client. I was Product Owner and built the working MVP myself in Lovable.
+- [SooYou](https://talindagroup.com/sooyou.html): Innovation tournament. A tool that helps people feel ready before a social event. I led product strategy, and 88% of the 25 people we interviewed wanted it.
+- [Trader Joe's Digital Feedback Roadmap](https://talindagroup.com/traderjoes-paper.html): Research paper. A 12-month plan for collecting customer feedback digitally without losing the store culture.
